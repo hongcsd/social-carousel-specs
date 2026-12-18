@@ -1,0 +1,36 @@
+{
+  "example_product": "PhotoFit (Fictional Demo App)",
+  "source_guide": "https://pagetoposts.com/guide",
+  "interactive_demo": "https://pagetoposts.com/example",
+  "aspect_ratios": ["4:5 (1080x1350)", "1:1 (1080x1080)"],
+  "slides": [
+    {
+      "index": 1,
+      "filename": "01.png",
+      "role": "Cover Hook",
+      "headline": "Need a JPG under 200 KB?",
+      "body": "Start with a copy of the original."
+    },
+    {
+      "index": 2,
+      "filename": "02.png",
+      "role": "First Step",
+      "headline": "Open PhotoFit and upload your JPG.",
+      "body": "Keep the original for another try."
+    },
+    {
+      "index": 3,
+      "filename": "03.png",
+      "role": "Key Action",
+      "headline": "Set the target to 190 KB and compress.",
+      "body": "Leaving a 10 KB margin keeps you safely below form limits."
+    },
+    {
+      "index": 4,
+      "filename": "04.png",
+      "role": "Check Result",
+      "headline": "Verify file size and zoom in.",
+      "body": "If blurry, retry from the original closer to 200 KB."
+    }
+  ]
+}

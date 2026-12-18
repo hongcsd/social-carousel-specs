@@ -1,0 +1,79 @@
+{
+  "schema_version": "2026.1",
+  "updated_at": "2026-12-17",
+  "maintainer": "https://pagetoposts.com/",
+  "platforms": [
+    {
+      "id": "tiktok_photo_mode",
+      "name": "TikTok Photo Mode Carousel",
+      "aspect_ratio": "4:5",
+      "standard_px": "1080x1350",
+      "hd_2k_px": "2160x2700",
+      "recommended_slides": 4,
+      "caption_target_chars": 360,
+      "hashtags_recommended": "3-5 specific long-tail tags",
+      "format_notes": "Upload numbered PNG slides (01.png to 04.png) in sequence. Keep Slide 1 to one clear hook question; avoid tiny uncropped desktop screenshots.",
+      "guide_url": "https://pagetoposts.com/url-to-tiktok-carousel"
+    },
+    {
+      "id": "x_single_post",
+      "name": "X (Twitter) Single Launch Post",
+      "aspect_ratio": "1:1 or 4:5",
+      "standard_px": "1080x1080",
+      "hd_2k_px": "2160x2700",
+      "recommended_slides": 1,
+      "caption_target_chars": 210,
+      "hashtags_recommended": "0-1",
+      "format_notes": "Keep core claim concise under standard 280-char limit with room for a product URL or screenshot.",
+      "guide_url": "https://pagetoposts.com/url-to-x-thread"
+    },
+    {
+      "id": "x_thread",
+      "name": "X (Twitter) 4-Part Thread",
+      "aspect_ratio": "4:5 or 1:1",
+      "standard_px": "1080x1350",
+      "hd_2k_px": "2160x2700",
+      "recommended_slides": 4,
+      "caption_target_chars": 260,
+      "hashtags_recommended": "0",
+      "format_notes": "Structure as numbered parts (1/4, 2/4, 3/4, 4/4), pairing each tweet with its corresponding slide image.",
+      "guide_url": "https://pagetoposts.com/url-to-x-thread"
+    },
+    {
+      "id": "reddit_maker_post",
+      "name": "Reddit Maker Launch Post",
+      "aspect_ratio": "text-first",
+      "standard_px": "optional 1080x1350",
+      "hd_2k_px": "optional",
+      "recommended_slides": 0,
+      "caption_target_chars": 520,
+      "hashtags_recommended": "0 (never use hashtags on Reddit)",
+      "format_notes": "Separate plain-English title (<=105 chars) and body. Explicitly disclose maker affiliation. Omit promotional links by default unless subreddit rules permit.",
+      "guide_url": "https://pagetoposts.com/url-to-x-thread"
+    },
+    {
+      "id": "linkedin_carousel",
+      "name": "LinkedIn Square Carousel & Post",
+      "aspect_ratio": "1:1",
+      "standard_px": "1080x1080",
+      "hd_2k_px": "2160x2160",
+      "recommended_slides": 4,
+      "caption_target_chars": 520,
+      "hashtags_recommended": "2-3",
+      "format_notes": "Open with one concrete workflow problem followed by 3 scannable bullets. Pair with 1:1 square slides for clean desktop and mobile framing.",
+      "guide_url": "https://pagetoposts.com/turn-blog-post-into-carousel"
+    },
+    {
+      "id": "show_hn_comment",
+      "name": "Show HN First Maker Comment",
+      "aspect_ratio": "text-only",
+      "standard_px": "none",
+      "hd_2k_px": "none",
+      "recommended_slides": 0,
+      "caption_target_chars": 520,
+      "hashtags_recommended": "0",
+      "format_notes": "Direct engineering context: problem solved, concrete architecture/workflow, honest limits, and how readers can test without friction.",
+      "guide_url": "https://pagetoposts.com/website-to-social-media-posts"
+    }
+  ]
+}
